@@ -1,6 +1,10 @@
-#box {
+#stationary {
   height: 200px;
   width: 200px;
   position: absolute;
   background-color: purple;
+}
+#box {
+  height: 20px;
+  width: 20px;
 }
